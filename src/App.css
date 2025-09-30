@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+
+:root {
+  /* Branding Colors (Dark Navy/Indigo for Discipline) */
+  --color-primary: #1e3a8a; /* Deep Indigo-900 */
+  --color-primary-hover: #172a6b; /* Slightly darker */
+  --color-secondary: #f0f4ff; /* Very light blue for subtle backgrounds */
+  --color-accent: #34d399; /* Emerald for success/streak */
+  --color-accent-dark: #059669; /* Darker emerald */
+
+  /* Global Fonts */
+  --font-family-sans: 'Inter', sans-serif;
+  
+  /* Spacing and Shadows */
+  --shadow-lg-custom: 0 10px 15px -3px rgba(30, 58, 138, 0.1), 0 4px 6px -2px rgba(30, 58, 138, 0.05);
+}
+
+body {
+  font-family: var(--font-family-sans);
+  background-color: #f7f9fb; /* Light off-white/gray background */
+  color: #1f2937; /* Dark gray text */
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+/* Base button style reset */
+button {
+  cursor: pointer;
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem; /* Large enough for a solid feel */
+  font-weight: 600;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+}
+
+/* --- 2. Component Styles (Provided by User) --- */
+
+/* Container */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* Align to top now that we use the full screen */
+  text-align: center;
+  gap: 2rem;
+  max-width: 800px;
+  margin: auto;
+  padding: 2rem;
+  min-height: 100vh; /* Ensure container covers full height */
+}
+
+/* Header */
+.header p {
+  font-size: 1.1rem;
+  opacity: 0.85;
+  max-width: 50ch;
+  margin: 0 auto;
+}
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+button.primary {
+  background-color: var(--color-primary);
+  color: white;
+  border: none;
+}
+
+button.primary:hover {
+  background-color: var(--color-primary-hover);
+  box-shadow: var(--shadow-lg-custom);
+  transform: translateY(-1px);
+}
+
+button.secondary {
+  background-color: transparent;
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+}
+
+button.secondary:hover {
+  background-color: var(--color-primary);
+  color: white;
+  box-shadow: var(--shadow-lg-custom);
+}
+
+/* Footer */
+.footer {
+  font-size: 0.9rem;
+  opacity: 0.7;
+  margin-top: 2rem;
+  padding: 1rem 0;
+  width: 100%;
+  text-align: center;
+}
